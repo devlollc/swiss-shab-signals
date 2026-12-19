@@ -2,6 +2,9 @@ name: Publish to MCP registry
 
 on:
   workflow_dispatch:
+  workflow_run:
+    workflows: ["Publish to PyPI"]
+    types: [completed]
 
 jobs:
   publish:
