@@ -34,6 +34,12 @@ Two read-only tools:
 - `list_swiss_company_signals(kind, canton, date_from, date_to, max_results)`: legal-entity events with company name, town, canton, date and a link to the SHAB publication.
 - `swiss_signal_counts(date_from, date_to, by_canton)`: aggregate counts per kind (and canton), no company names.
 
+### Try it on Glama
+
+[![swiss-shab-signals MCP server](https://glama.ai/mcp/servers/devlollc/swiss-shab-signals/badges/score.svg)](https://glama.ai/mcp/servers/devlollc/swiss-shab-signals)
+
+The server has a listing on [Glama](https://glama.ai/mcp/servers/devlollc/swiss-shab-signals), where you can browse its tools, check its quality score and test it online with [MCP Inspector](https://glama.ai/mcp/inspector) before installing it.
+
 ## What it returns, and what it does not
 
 - **Legal entities only.** A publication is kept when the title carries the legal form of a juridical person: AG, SA, GmbH, Sàrl, Sagl, cooperative (Genossenschaft, société coopérative), foundation (Stiftung, Fondation, Fondazione). Sole proprietorships, partnerships (Kollektiv-, Kommanditgesellschaft, SNC, SCS) and anything else are dropped, because their titles carry a natural person's name. Tests cover German, French and Italian titles.
