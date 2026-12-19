@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.devlollc/swiss-shab-signals",
+  "title": "Swiss SHAB Company Signals",
+  "description": "Swiss B2B trigger events from the public SHAB gazette: new, changed and deleted companies by canton and date. No API key.",
+  "repository": {"url": "https://github.com/devlollc/swiss-shab-signals", "source": "github"},
+  "websiteUrl": "https://devlo.ch",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "swiss-shab-signals",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": {"type": "stdio"}
+    }
+  ]
+}
